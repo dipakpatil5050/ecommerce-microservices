@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: customer-service
+  mongodb:
+    username: dipak
+    password: dipak
+    host: localhost
+    port: 27017
+    database: customer
+    authentication-database: admin
+
+server:
+  port: 8090
